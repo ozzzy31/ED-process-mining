@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+matplotlib
+scipy
+statsmodels
+pm4py>=2.7
+jupyter
